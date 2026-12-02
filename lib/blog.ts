@@ -7,6 +7,7 @@ export const blogCategories = [
   "Databases",
   "Agents",
   "Product thinking",
+  "AI models",
 ] as const;
 export type Post = {
   slug: string;
